@@ -1,0 +1,1 @@
+https://zendesk.github.io/mobile_sdk_javadocs/
